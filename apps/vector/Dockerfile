@@ -1,1 +1,1 @@
-FROM docker.io/timberio/vector:0.62.0-debian
+FROM docker.io/timberio/vector:0.63.0-debian
