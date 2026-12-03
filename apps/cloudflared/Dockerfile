@@ -1,1 +1,1 @@
-FROM docker.io/cloudflare/cloudflared:2026.11.2
+FROM docker.io/cloudflare/cloudflared:2026.12.0
