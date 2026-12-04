@@ -1,1 +1,1 @@
-FROM docker.io/alpine:3.24.4
+FROM docker.io/alpine:3.25.0
