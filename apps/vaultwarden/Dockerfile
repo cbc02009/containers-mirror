@@ -1,1 +1,1 @@
-FROM docker.io/vaultwarden/server:1.37.5
+FROM docker.io/vaultwarden/server:1.38.0
